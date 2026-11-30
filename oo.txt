@@ -1,0 +1,11 @@
+1st   sudo dnf insall amazon-efs-utils
+
+2nd   sudo mkdir -p /mnt/efs
+
+3rd  sudo mount attach   :/ /mnt/efs
+
+4th sudo chown ec2-user:ec2-user /mnt/efs
+
+5th mkdir ssh
+
+df -h /mnt/efs
